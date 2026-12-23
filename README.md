@@ -1,23 +1,22 @@
-# Dalbråten – ny webbplats
+# Dalbråten
+Webbplats för hästuppfödning, hästarkiv och ridhus i Munkfors.
 
-**Förhandsversion**, framtagen december 2026. Befintliga dalbraten.se har inte ändrats.
+## Struktur och publicering
+- index.html och övriga HTML-sidor direkt i projektroten.
+- css/ – gemensam responsiv design.
+- js/ – mobilmeny, hästfilter och bokningsfunktion.
+- images/ – vektorlogotyper, favicon och bilder i WebP/JPEG.
+- fonts/ – lokala typsnitt med licenser.
+- production/ – PHP-kod och guide för direkt e-post vid skriven servermiljö.
 
-## Kör lokalt
-Öppna `index.html` i projektroten i VS Code och starta Live Server.
-All HTML, CSS, JS, typografi, SVG-logotyper och bildmaterial finns i projektets mappar.
-Inga ramverk eller externa typsnitt/CDN behövs. Publicera projektroten på vanlig statisk hosting, till exempel GitHub Pages med main och /(root).
+Öppna index.html i VS Code med Live Server. På GitHub Pages: välj Deploy from a branch, main, /(root). Ingen byggprocess behövs.
 
-## Innehåll
-- Responsiv startsida, hästarkiv med namn- och rasfilter, avel/historia, till salu, ridhus, om oss och kontakt.
-- Historiska hästprofiler och bildgallerier migrerade från den äldre webbplatsen. Äldre .htm-adresser för huvudsidorna leder vidare till de nya.
-- WebP-bilder med JPEG-alternativ, lokala WOFF-typsnitt (licenstexter medföljer).
-- Plommonfärgad och ljus SVG-logotyp (alla bokstäver vektoriserade till paths), SVG-favicon.
-- Ridhusbokningsformulär i förhandsläge samt serverkod för verklig e-post. Följ `production/README.md` för att aktivera e-post på webbhotellet.
+## Bokning
+Standardläget `mailto` i js/config.js skapar ett mejl med besökarens bokningsförfrågan. Besökaren öppnar sitt e-postprogram och skickar meddelandet själv, eller kopierar texten. Ingen bokning bekräftas automatiskt. För direkt e-post via PHP, se production/README.md.
 
 ## Grafisk profil
 Plommon #56364F, mörk plommon #382531, skogsgrön #33473C, varm gräddvit #F7F3EA, dämpat guld #B69A68, mörkbrun #302820.
-Typsnitt: Cormorant Garamond (rubriker), Jost (brödtext). Logotypen har ingen fontberoende text.
+Typsnitt: Cormorant Garamond och Jost. Logotyperna är vektoriserade SVG-filer.
 
-## Före publicering
-Bekräfta kontaktväg, aktuella ridhuspriser och bokningsregler, vilka hästar som finns till salu, bildernas publiceringsrätt och fotografkrediter. Historiska uppgifter ska beskrivas som historiska.
-Integritetstexten i förhandsversionen är ett utkast; uppdatera utifrån ägarens faktiska hantering. Ingen verklig e-post har skickats i demot.
+## Driftsättning
+Kontrollera med ägarna att kontaktadress, uthyrningsinformation, bildrättigheter och integritetstext stämmer överens med verksamheten. Webbplatsen anger därför inga obekräftade priser eller aktuella hästannonser.

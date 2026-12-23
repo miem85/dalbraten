@@ -9,4 +9,6 @@ function filterHorses(){const q=(search?.value||'').trim().toLocaleLowerCase('sv
 for(const f of filters)f.addEventListener('click',()=>{category=f.dataset.filter;for(const b of filters)b.setAttribute('aria-pressed',String(b===f));filterHorses()});
 search?.addEventListener('input',filterHorses);
 if(cards.length)filterHorses();
-if(window.DALBRATEN_PREVIEW===false){document.querySelector('#preview-banner')?.setAttribute('hidden','');}
+
+
+if(window.DALBRATEN_BOOKING_MODE==="server"){const p=document.querySelector("#privacy-mode");if(p)p.textContent="När du skickar bokningsförfrågan överförs de uppgifter du fyllt i till Dalbråtens bokningsmejl. Formuläret lagrar inte uppgifterna i en databas.";}

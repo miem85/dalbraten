@@ -1,5 +1,5 @@
 # Dalbråten
-Webbplats för hästuppfödning, hästarkiv och ridhus i Munkfors.
+Webbplats för hästuppfödning, hästprofiler och ridhus i Munkfors.
 
 ## Struktur och publicering
 - index.html och övriga HTML-sidor direkt i projektroten.
